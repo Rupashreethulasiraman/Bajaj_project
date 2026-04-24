@@ -121,11 +121,11 @@ export async function POST(request) {
             unvisited = [...nodes].filter(n => !visited.has(n));
         }
         const responseData = {
-            "user id": USER_ID,
-            "email id": EMAIL,
-            "college roll number": ROLL_NUMBER,
+            "user_id": USER_ID,
+            "email_id": EMAIL,
+            "college_roll_number": ROLL_NUMBER,
             "hierarchies": hierarchies,
-            "invalid entries": invalid_entries,
+            "invalid_entries": invalid_entries,
             "duplicate_edges": duplicate_edges,
             "summary": {
                 "total_trees": total_trees,
